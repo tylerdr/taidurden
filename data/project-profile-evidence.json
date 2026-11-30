@@ -173,6 +173,10 @@
     "asOf": "2026-10-23",
     "sourceUrl": "https://specsprint.ai/",
     "publicUrl": "https://specsprint.ai",
+    "secondaryOffer": {
+      "label": "View the skincare packaging kit",
+      "url": "https://specsprint.ai/packaging/"
+    },
     "sourceKind": "Current deployed homepage source; route provenance in docs/revenue-verification/2026-10-23-SPECSPRINT-LISTING.md",
     "sourceCommit": "0f6ea6e0c86e4cc0624e60372dc5f4657460a8c0",
     "sourcePath": "apps/specsprint/industrial.ts",
