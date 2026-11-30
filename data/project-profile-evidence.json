@@ -170,10 +170,11 @@
     ]
   },
   "SpecSprint": {
-    "asOf": "2026-10-23",
-    "sourceUrl": "https://specsprint.ai/",
-    "publicUrl": "https://specsprint.ai",
-    "sourceKind": "Current deployed homepage source; route provenance in docs/revenue-verification/2026-10-23-SPECSPRINT-LISTING.md",
+    "asOf": "2026-11-30",
+    "sourceUrl": "https://specsprint.ai/start/",
+    "publicUrl": "https://specsprint.ai/catalog/?exercise=pump-revision",
+    "summary": "Compare two revisions of a fictional pump in SpecSprint’s equipment catalog. Check the conflicting flow values against their source pages, then export the comparison. For a real batch of drawings and specifications, request a human-reviewed recovery pilot from the catalog. Scope, price and delivery are agreed before work begins.",
+    "sourceKind": "The public pilot intake links to the pump revision exercise. Earlier industrial homepage source is recorded below.",
     "sourceCommit": "0f6ea6e0c86e4cc0624e60372dc5f4657460a8c0",
     "sourcePath": "apps/specsprint/industrial.ts",
     "commercialStatus": "Human-reviewed industrial pilot; scope, price and delivery agreed before work begins",
