@@ -70,11 +70,13 @@
     "valueEvent": "A tested, customer-owned request-processing workflow with review controls and traceable results"
   },
   "SpotBundle": {
-    "asOf": "2026-09-17",
-    "sourceUrl": "https://spotbundle.com",
-    "publicUrl": "https://spotbundle.com",
+    "asOf": "2026-12-01",
+    "sourceUrl": "https://spotbundle.com/#channel-map",
+    "publicUrl": "https://spotbundle.com/startup-promotion-channels?utm_source=taidurden_map",
     "category": "Business operators",
-    "valueEvent": "A documented launch-distribution program with a channel-fit map, adapted assets and a clear record of submissions and results"
+    "summary": "Compare SaaS launch channels using SpotBundle’s free research on prices and reported clicks. The $49 one-time Channel Map shortlists eight channels from its catalog, with dated sources and caveats. A separate managed sprint handles submissions.",
+    "focus": ["Launch channel research", "Eight-channel shortlist", "Managed submissions"],
+    "valueEvent": "An eight-channel report for choosing where to launch, with source links, observed prices and caveats"
   },
   "PotentialPools": {
     "asOf": "2026-09-17",
