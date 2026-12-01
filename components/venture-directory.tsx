@@ -12,10 +12,12 @@ function Facet({label,value,onChange,options}:{label:string;value:string;onChang
 export function VentureDirectory({thesisSlug}:{thesisSlug?:string}){
  const [thesis,setThesis]=useState(thesisSlug??"all"),[audience,setAudience]=useState("all"),[kind,setKind]=useState("all"),[industry,setIndustry]=useState("all"),[model,setModel]=useState("all"),[query,setQuery]=useState("");
  const search = query.trim().toLowerCase();
+ const searchSlug = search.replace(/\s+/g, "-");
  const jobs = matchingDirectoryJobs(search);
  const selected = ventures.filter(venture => {
    const c = classificationFor(venture.id);
    const matchesQuery = `${venture.name} ${projectProfile(venture.id).summary}`.toLowerCase().includes(search)
+     || venture.slug === searchSlug
      || jobs.some(job => job.productIds.includes(venture.id));
    return matchesQuery
      && (thesis === "all" || belongsToThesis(venture.id, thesis))
