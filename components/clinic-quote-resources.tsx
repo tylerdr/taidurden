@@ -1,10 +1,11 @@
+import { clinicQuoteJob } from "@/lib/directory-jobs";
 import { DirectoryResourceLink } from "@/components/directory-resource-link";
 
 export function ClinicQuoteResources() {
   return (
-    <section id="compare-clinic-quotes" aria-labelledby="clinic-quote-heading" className="panel space-y-5 p-5 sm:p-7">
+    <section id={clinicQuoteJob.anchor} tabIndex={-1} aria-labelledby="clinic-quote-heading" className="panel space-y-5 p-5 sm:p-7">
       <div>
-        <h2 id="clinic-quote-heading" className="text-2xl font-semibold text-white">Compare TRT clinic quotes</h2>
+        <h2 id="clinic-quote-heading" className="text-2xl font-semibold text-white">{clinicQuoteJob.title}</h2>
         <p className="mt-2 text-muted-foreground">Check what a testosterone replacement therapy clinic includes and what you would pay over the same period.</p>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">

@@ -1,11 +1,12 @@
+import { drawingRevisionJob } from "@/lib/directory-jobs";
 import { DirectoryResourceLink } from "@/components/directory-resource-link";
 
 const campaign = "utm_source=taidurden&utm_medium=referral&utm_campaign=industrial_workflow&referrer_property=taidurden";
 
 export function IndustrialRevisionResources() {
   return (
-    <section id="compare-drawing-revisions" aria-labelledby="drawing-revision-heading" className="panel space-y-5 p-5 sm:p-7">
-      <h2 id="drawing-revision-heading" className="text-2xl font-semibold text-white">Compare equipment drawing revisions</h2>
+    <section id={drawingRevisionJob.anchor} tabIndex={-1} aria-labelledby="drawing-revision-heading" className="panel space-y-5 p-5 sm:p-7">
+      <h2 id="drawing-revision-heading" className="text-2xl font-semibold text-white">{drawingRevisionJob.title}</h2>
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <h3 className="font-semibold text-white">Trace a changed specification</h3>
