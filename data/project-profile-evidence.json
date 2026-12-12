@@ -24,7 +24,11 @@
     "tagline": "See what changed in a Shopify catalog.",
     "summary": "Compare two Shopify exports to spot changed products and variants, then check the differences before handing a correction back to the store team.",
     "audience": "Shopify operators and agencies checking a catalog update.",
-    "focus": ["Catalog comparison", "Variant changes", "Correction review"],
+    "focus": [
+      "Catalog comparison",
+      "Variant changes",
+      "Correction review"
+    ],
     "valueEvent": "A reviewer traces a changed variant to its source and can explain the next correction.",
     "sourceUrl": "https://catalogproof.vercel.app/",
     "publicUrl": "https://catalogproof.vercel.app/"
@@ -42,7 +46,7 @@
   "BuildOwnSell": {
     "asOf": "2026-10-03",
     "sourceUrl": "https://buildownsell.vercel.app",
-    "publicUrl": "https://buildownsell.vercel.app"
+    "publicUrl": "https://www.buildownsell.com/"
   },
   "CreditLatch": {
     "asOf": "2026-09-17",
@@ -52,7 +56,11 @@
     "tagline": "Find payment exceptions worth investigating.",
     "audience": "Bookkeeping and controller firms reviewing wholesale-client exports.",
     "summary": "CreditLatch checks payment and supplier-credit CSV exports for potential overpayments and unmatched credits, with source rows and review packets. The scanner runs in the browser; flagged amounts are not proof of money owed or recovered cash.",
-    "focus": ["Payment exceptions", "Supplier-credit checks", "Source-linked review"],
+    "focus": [
+      "Payment exceptions",
+      "Supplier-credit checks",
+      "Source-linked review"
+    ],
     "visual": "document",
     "valueEvent": "A source-linked exception review packet that a bookkeeper can verify with a client"
   },
@@ -69,8 +77,12 @@
     "category": "Vertical operations",
     "tagline": "Own the code behind privacy-request processing.",
     "audience": "Privacy and engineering teams at data brokers.",
-    "summary": "DeleteRail focuses on customer-owned privacy-request processing: retrieve request lists, match records, route review-gated actions and retain status evidence. The implementation is designed for the customer's cloud; designated reviewers retain legal and production decisions.",
-    "focus": ["Request processing", "Review-gated actions", "Customer-owned code"],
+    "summary": "Review the proposed scope of a California DROP implementation for a customer’s own PostgreSQL environment. Teams can rehearse the process while reviewers retain legal and production decisions.",
+    "focus": [
+      "Request processing",
+      "Review-gated actions",
+      "Customer-owned code"
+    ],
     "visual": "network",
     "valueEvent": "A tested, customer-owned request-processing workflow with review controls and traceable results"
   },
@@ -80,7 +92,11 @@
     "publicUrl": "https://spotbundle.com/startup-promotion-channels?utm_source=taidurden_map",
     "category": "Business operators",
     "summary": "Compare SaaS launch channels using SpotBundle’s free research on prices and reported clicks. The $49 one-time Channel Map shortlists eight channels from its catalog, with dated sources and caveats. A separate managed sprint handles submissions.",
-    "focus": ["Launch channel research", "Eight-channel shortlist", "Managed submissions"],
+    "focus": [
+      "Launch channel research",
+      "Eight-channel shortlist",
+      "Managed submissions"
+    ],
     "valueEvent": "An eight-channel report for choosing where to launch, with source links, observed prices and caveats"
   },
   "PotentialPools": {
@@ -118,8 +134,14 @@
     "commercialStatus": "Free public Briefing sample and equipment calculator",
     "summary": "Before buying equipment for a recovery studio, read the opening-edition sample of the free RWL Briefing for questions to ask about demand and operating costs. Use the equipment calculator to compare scenarios by changing revenue per session, cleaning time and booked utilization.",
     "resources": [
-      {"label": "Read the RWL Briefing sample", "href": "https://recoverywellnesslongevity.com/newsletter#sample-briefing"},
-      {"label": "Use the equipment calculator", "href": "https://recoverywellnesslongevity.com/tools/equipment-roi"}
+      {
+        "label": "Read the RWL Briefing sample",
+        "href": "https://recoverywellnesslongevity.com/newsletter#sample-briefing"
+      },
+      {
+        "label": "Use the equipment calculator",
+        "href": "https://recoverywellnesslongevity.com/tools/equipment-roi"
+      }
     ],
     "verificationLimits": [
       "Do not imply clinical benefits, financial returns, verified capture or paid delivery"
@@ -137,11 +159,11 @@
     ]
   },
   "AdsInChat": {
-    "asOf": "2026-10-23",
+    "asOf": "2026-12-12",
     "sourceUrl": "https://adsinchat.com",
     "publicUrl": "https://adsinchat.com",
-    "sourceKind": "User-authorized portfolio reconciliation; evidence and limits in docs/revenue-verification/2026-10-23-RECENT-LISTINGS.md",
-    "commercialStatus": "Storefront deployed; paid checkout disabled",
+    "sourceKind": "Public product homepage",
+    "commercialStatus": "Public product reviewed; checkout not assessed",
     "verificationLimits": [
       "Rules-based templates, not model generation or ad management",
       "No platform eligibility, ad outcome, customer result or revenue claim",
@@ -171,11 +193,11 @@
     ]
   },
   "HybridMarks": {
-    "asOf": "2026-10-23",
-    "sourceUrl": "https://hybrid-marks-sprinter.vercel.app/marks",
-    "publicUrl": "https://hybrid-marks-sprinter.vercel.app/marks",
-    "sourceKind": "User-authorized portfolio reconciliation; evidence and limits in docs/revenue-verification/2026-10-23-RECENT-LISTINGS.md",
-    "commercialStatus": "Live prototype; custom domain and current paid offer unresolved",
+    "asOf": "2026-12-12",
+    "sourceUrl": "https://hybrid-marks-sprinter.vercel.app/",
+    "publicUrl": "https://hybrid-marks-sprinter.vercel.app/",
+    "sourceKind": "Public product homepage",
+    "commercialStatus": "Public product reviewed; checkout not assessed",
     "verificationLimits": [
       "Do not promote the historical USD19 field kit as the new benchmark offer",
       "Do not promise training or health outcomes"
