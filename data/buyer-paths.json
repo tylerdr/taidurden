@@ -1,0 +1,256 @@
+{
+  "ai-business-blueprint": {
+    "question": "Would a pilot cut next year’s bill?",
+    "detail": "Remove bookings that cannot be cancelled and see whether the remaining savings cover a review.",
+    "action": "Check a contractor renewal",
+    "url": "https://aibizblueprint.com/explore?template=decision-pack&renewal=example"
+  },
+  "aiopsguide": {
+    "question": "Should you renew an automation contract?",
+    "detail": "Change the vendor quote and see whether the savings survive setup costs and corrections.",
+    "action": "Run a renewal review",
+    "url": "https://aiopsguide.com/operator-sample/renewal-review"
+  },
+  "alivelongevity": {
+    "question": "What happens when Tuesday falls apart?",
+    "detail": "Use the free weekly review for one missed plan. For overlapping conflicts, the Blueprint adds a busy-week planning table and backups for travel or overtime.",
+    "action": "See a changed week",
+    "url": "https://alivelongevity.com/guides/longevity-blueprint#week-two-heading",
+    "offer": {
+      "label": "View the $19 Blueprint",
+      "url": "https://alivelongevity.com/guides/longevity-blueprint"
+    }
+  },
+  "brandkit": {
+    "question": "Can a developer use the brand files?",
+    "detail": "Inspect how the sample colors, type and code fit together before planning a handoff.",
+    "action": "Inspect the Voltloop files",
+    "url": "https://www.brandkitexpress.com/examples/voltloop#handoff"
+  },
+  "cimreader": {
+    "question": "Would a disputed adjustment change the price?",
+    "detail": "Trace the sample deal back to its supporting numbers, then exclude a disputed adjustment and compare the result with the asking price.",
+    "action": "Review the sample deal",
+    "url": "https://cimreader.vercel.app/demo#deal-log"
+  },
+  "everymcp": {
+    "question": "Did the connector return the right tickets?",
+    "detail": "Compare two result sets with identical counts. Find the closed ticket and the missing open one before choosing a connector.",
+    "action": "Try the ticket check",
+    "url": "https://everymcp.com/blog/mcp-servers-for-database-access#ticket-check"
+  },
+  "getfoundinchat": {
+    "question": "Why is the quote page still missing?",
+    "detail": "Check the page and its response headers separately. See what a developer needs to change before a retest.",
+    "action": "Trace the indexing problem",
+    "url": "https://www.getfoundinchat.com/examples/quote-page-noindex"
+  },
+  "hireagentbuilders": {
+    "question": "Can the builder pass your acceptance test?",
+    "detail": "Compare two bids against one requirement. Save the bid version, failure and evidence reference for the next round.",
+    "action": "Compare sample bids",
+    "url": "https://hireagentbuilders.com/samples/bid-acceptance-review.html"
+  },
+  "ogfixer": {
+    "question": "Will the right image appear when you share a page?",
+    "detail": "Check a public link, inspect the preview and retest the same page after a change. Keep private links out of the checker.",
+    "action": "Check a public link",
+    "url": "https://ogfixer.com/"
+  },
+  "ohio-power-picker": {
+    "question": "Which source sent eligible inquiries?",
+    "detail": "Use the broker example to see how resolving disputed rows changes a source comparison. Archived rates are historical.",
+    "action": "Open the broker tools",
+    "url": "https://ohioelectricityrates.com/about#broker-tools"
+  },
+  "peakedlabs": {
+    "question": "Does a $140 renewal still cost the same?",
+    "detail": "Compare monthly and 28-day billing for free. The nine printable worksheets add a place to keep written quotes, the clinic’s reply and the date to give notice.",
+    "action": "Compare billing intervals",
+    "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit#renewal-example",
+    "offer": {
+      "label": "View the $29 decision kit",
+      "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit"
+    }
+  },
+  "playdays": {
+    "question": "Can another caregiver run tomorrow’s activity?",
+    "detail": "Start with a single book. See how a printable plan changes when time or supplies run short.",
+    "action": "Try two afternoons",
+    "url": "https://ourplaydays.com/packs/examples/book-week.html"
+  },
+  "portcoaudit": {
+    "question": "Can the team trace the claim behind its decision?",
+    "detail": "Put the claim and its citations on one page. Check what is missing before passing the brief to a reviewer.",
+    "action": "Open the decision brief",
+    "url": "https://portcoaudit.com/tools/decision-brief.html"
+  },
+  "protocolrank": {
+    "question": "Do the studies measure the outcome you care about?",
+    "detail": "Read the free excerpt to check one claim. The full PDF puts ten protocols in a consistent format for comparing evidence, uncertainty and cost.",
+    "action": "Read the excerpt",
+    "url": "https://protocolrank.com/guides/protocol-ranking-guide#guide-excerpt",
+    "offer": {
+      "label": "View the $19 guide",
+      "url": "https://protocolrank.com/guides/protocol-ranking-guide"
+    }
+  },
+  "roofrainmaker": {
+    "question": "Which job would help a homeowner choose?",
+    "detail": "Review a finished example before deciding which job to feature. Check permissions and ask about availability before committing to a production schedule.",
+    "action": "Explore job examples",
+    "url": "https://www.roofrainmaker.com/services/roofing-reels"
+  },
+  "roofingreels": {
+    "question": "What can a single job show a prospective customer?",
+    "detail": "Compare three cuts made to answer different estimate questions. Choose the one that helps explain your own scope.",
+    "action": "Watch the sample edits",
+    "url": "https://roofingreels.com/examples/estimate-edge/index.html"
+  },
+  "shotfreetrt": {
+    "question": "Do the booking pages agree on rescheduling?",
+    "detail": "Compare the written policy with what a caller hears. Flag a fee or timing mismatch for the front desk to resolve.",
+    "action": "Check booking details",
+    "url": "https://shotfreetrt.com/clinic-booking-check"
+  },
+  "shreddify": {
+    "question": "Can you keep a plan when your week changes?",
+    "detail": "Try the walking example first. Pro adds a four-week plan with preparation, fallback instructions and an export you can keep.",
+    "action": "Try the planner",
+    "url": "https://shreddify.com/plan",
+    "offer": {
+      "label": "View the $9 Pro unlock",
+      "url": "https://shreddify.com/pricing"
+    }
+  },
+  "sproutparent": {
+    "question": "Can the next caregiver pick up the same routine?",
+    "detail": "Print two copies of a short handoff so both adults can use the same cues when it is time to put shoes on.",
+    "action": "Try a routine handoff",
+    "url": "https://sproutparent.com/sample/calm-scripts/shoe-handoff"
+  },
+  "uiproof": {
+    "question": "Which screens still need a retest?",
+    "detail": "Check a changed screen on mobile, then see how including its parent screens changes the desktop work left to do.",
+    "action": "Review a sample release",
+    "url": "https://uiproof.com/proof/demo?release=demo-4"
+  },
+  "winemakeros": {
+    "question": "Do you need a cellar session for this lot?",
+    "detail": "Check what to prepare, which decisions a session can cover and whether a slot is available before scheduling work.",
+    "action": "Check the session scope",
+    "url": "https://winemakeros.com/pricing"
+  },
+  "brighter-postpartum": {
+    "question": "What changed between shifts?",
+    "detail": "Use the fictional office example to catch an unassigned handoff and missing permission before a change of shift.",
+    "action": "Try the office handoff",
+    "url": "https://brighterpostpartum.com/partners/office-handoff"
+  },
+  "little-acre-lab": {
+    "question": "How many packs should the customer take home?",
+    "detail": "Account for the plants already on hand and print the order for the counter. Reopen the example for the next shopper.",
+    "action": "Try the lettuce counter",
+    "url": "https://littlefarmlab.com/retail-examples/lettuce-counter.html?demo=one-row"
+  },
+  "buildownsell": {
+    "question": "Is the ownership evidence current enough for a call?",
+    "detail": "Compare a partial extract with a complete record and see how that changes the shortlist.",
+    "action": "Run the ownership check",
+    "url": "https://www.buildownsell.com/ownership-screen.html"
+  },
+  "catalogproof": {
+    "question": "Which variants changed in the catalog update?",
+    "detail": "Compare Shopify exports and inspect a worked report before sending a correction list to a client.",
+    "action": "Inspect a catalog change",
+    "url": "https://catalogproof.vercel.app/examples/catalog-change-review.html"
+  },
+  "creditlatch": {
+    "question": "Which supplier credits need review?",
+    "detail": "Use the free scan on permitted exports. Check flagged rows against the original records before counting any recovery.",
+    "action": "Open the scan",
+    "url": "https://creditlatch.vercel.app/"
+  },
+  "deleterail": {
+    "question": "Did an unrelated record change too?",
+    "detail": "Follow the sample from before to after. See why a missing target record alone cannot close the review.",
+    "action": "Inspect a sample report",
+    "url": "https://deleterail.vercel.app/sample/postgres"
+  },
+  "spotbundle": {
+    "question": "Which launch channels are worth researching?",
+    "detail": "See three entries for free. The one-time Channel Map includes eight ranked options with dated sources and caveats. It does not include placement or submissions.",
+    "action": "Read three fictional entries",
+    "url": "https://spotbundle.com/samples/channel-map.html",
+    "offer": {
+      "label": "View the $49 Channel Map",
+      "url": "https://spotbundle.com/#channel-map"
+    }
+  },
+  "potentialpools": {
+    "question": "Will this stop fit the weekly route?",
+    "detail": "Check detour time, visit frequency and a five-visit month before deciding what to quote.",
+    "action": "Try a weekly quote",
+    "url": "https://potentialpools.com/#weekly-quote"
+  },
+  "little-lines": {
+    "question": "Can you find last year’s drawings?",
+    "detail": "Plan the pages and captions on paper, then inspect a sample year using fictional artwork.",
+    "action": "Plan a yearbook",
+    "url": "https://little-lines-ai.vercel.app/year-book-planner"
+  },
+  "specsprint": {
+    "question": "What changed in the revised specification?",
+    "detail": "Compare the pump example with its source record. Identify which revision to send back for clarification.",
+    "action": "Explore a revision review",
+    "url": "https://specsprint.ai/catalog/?exercise=pump-revision"
+  },
+  "ai-readiness-audit": {
+    "question": "Which reply needs a person to step in?",
+    "detail": "Try a case where an approval is missing. Save the decision and the condition that would allow a new pilot.",
+    "action": "Review a sample reply",
+    "url": "https://ai-readiness-audit-ten.vercel.app/reply-review.html"
+  },
+  "scope-your-saas": {
+    "question": "What would justify a software build?",
+    "detail": "Write a brief, set the stop rules and score a pilot before committing to a build.",
+    "action": "Start a pilot brief",
+    "url": "https://scopeyoursaas.com/"
+  },
+  "recovery-wellness-longevity": {
+    "question": "What is the most you can pay for equipment?",
+    "detail": "Include service fees over the full term and see when a quote exceeds the budget.",
+    "action": "Check a service fee",
+    "url": "https://recoverywellnesslongevity.com/tools/equipment-roi#service-fee-review"
+  },
+  "closepilot-sop": {
+    "question": "Does the handoff match the approved source?",
+    "detail": "Compare two revisions and see why matching totals can still leave review work open.",
+    "action": "Check the sample handoff",
+    "url": "https://closepilot-sop.vercel.app/sample#review-handoff"
+  },
+  "adsinchat": {
+    "question": "How many sales would cover the campaign?",
+    "detail": "Change the sale count and see how it affects the decision at a fixed spending cap.",
+    "action": "Run the campaign example",
+    "url": "https://adsinchat.com/sample"
+  },
+  "closekit": {
+    "question": "Can this exception be closed?",
+    "detail": "Check a revised task against its evidence and find the missing approval before rolling it forward.",
+    "action": "Inspect the close example",
+    "url": "https://closekit.buildownsell.com/sample"
+  },
+  "surveyclose": {
+    "question": "Which responses changed the finding?",
+    "detail": "Compare two coding passes that report the same count and identify the rows that moved.",
+    "action": "Compare coding passes",
+    "url": "https://surveyclose.com/guides/reporting-theme-counts/#compare-coding-passes"
+  },
+  "hybrid-marks": {
+    "question": "Is the retest comparable?",
+    "detail": "Try the benchmark preview and record the setup alongside the result. Keep a separate copy before leaving the session.",
+    "action": "Try the benchmark",
+    "url": "https://hybrid-marks-sprinter.vercel.app/marks"
+  }
+}

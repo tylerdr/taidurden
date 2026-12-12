@@ -1,3 +1,4 @@
+import {BuyerPath} from "@/components/buyer-path";
 import Image from "next/image";
 import Link from "next/link";
 import {notFound} from "next/navigation";
@@ -20,6 +21,7 @@ export default async function VentureDetail({params}:Props){
  return <div className="space-y-8 pb-8" data-site-revision={process.env.VERCEL_GIT_COMMIT_SHA??"local"}>
  <Link href="/ventures" className="inline-flex min-h-11 items-center text-sm text-terminal">← All Tai products</Link>
  <section className="grid items-center gap-7 lg:grid-cols-2"><div className="space-y-4"><ThesisTags projectId={v.id}/><h1 className="text-4xl font-semibold tracking-tight text-white md:text-5xl">{v.name}</h1><p className="text-xl leading-relaxed text-white/90">{profile.tagline}</p><p className="leading-relaxed text-muted-foreground">{profile.summary}</p>{url&&<a href={url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg bg-terminal px-5 font-semibold text-black">Visit project website ↗</a>}</div><figure className="panel overflow-hidden"><Image src={art??projectImagePath(v.slug)} alt={`${v.name} — ${profile.tagline}`} width={1200} height={630} unoptimized={!art} priority sizes="(max-width: 1023px) 100vw, 50vw" className="h-auto w-full" data-project-image={v.slug}/><figcaption className="px-4 py-3 text-xs text-muted-foreground">{art?"Existing brand artwork":"Rendered project share image"} · not a product screenshot</figcaption></figure></section>
+ <BuyerPath slug={v.slug}/>
  <section className="panel grid gap-6 p-6 md:grid-cols-[1fr_1.5fr]"><div><h2 className="text-xl font-semibold text-white">Who it is for</h2><p className="mt-3 leading-relaxed text-muted-foreground">{profile.audience}</p></div><div><h2 className="text-xl font-semibold text-white">Product focus</h2><ul className="mt-4 grid gap-3 sm:grid-cols-3">{profile.focus.map(item=><li key={item} className="rounded-lg border border-terminal/20 p-4 text-sm text-white/90">{item}</li>)}</ul></div></section>
  {profile.resources && (
    <nav aria-label="Project resources" className="flex flex-wrap gap-3">

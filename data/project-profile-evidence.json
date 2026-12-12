@@ -20,7 +20,12 @@
     "publicUrl": "https://everymcp.com/"
   },
   "CatalogProof": {
-    "asOf": "2026-10-03",
+    "asOf": "2026-12-11",
+    "tagline": "See what changed in a Shopify catalog.",
+    "summary": "Compare two Shopify exports to spot changed products and variants, then check the differences before handing a correction back to the store team.",
+    "audience": "Shopify operators and agencies checking a catalog update.",
+    "focus": ["Catalog comparison", "Variant changes", "Correction review"],
+    "valueEvent": "A reviewer traces a changed variant to its source and can explain the next correction.",
     "sourceUrl": "https://catalogproof.vercel.app/",
     "publicUrl": "https://catalogproof.vercel.app/"
   },
