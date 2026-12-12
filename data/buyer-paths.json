@@ -252,5 +252,11 @@
     "detail": "Try the benchmark preview and record the setup alongside the result. Keep a separate copy before leaving the session.",
     "action": "Try the benchmark",
     "url": "https://hybrid-marks-sprinter.vercel.app/marks"
+  },
+  "dream-hangouts": {
+    "question": "What fits in a 60 × 40 barn?",
+    "detail": "Compare four layouts for the same footprint before deciding how much space to give each activity.",
+    "action": "Compare four layouts",
+    "url": "https://dreamhangouts.com/60x40-barndominium"
   }
 }
