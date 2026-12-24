@@ -15,7 +15,13 @@ const hashes=new Set();
 try{
  let ready=false;for(let i=0;i<60;i++){if(child&&child.exitCode!==null)throw new Error('Server exited');try{if((await get('/')).ok){ready=true;break;}}catch{}await sleep(500);}if(!ready)throw new Error('Server not ready');
  const paths=['/','/ventures/','/theses/','/process/','/story/','/journal/','/newsletter/','/services/',...data.entries.map(e=>`/ventures/${e.slug}/`),...theses.map(t=>`/theses/${t.slug}/`)];
+ const canonicalUrls = new Set();
  for(const path of paths){const r=await get(path),html=await r.text();if(!r.ok||!html.includes('<h1'))throw new Error(`Failed page ${path}`);if(retired.test(html))throw new Error(`Retired identity at ${path}`);
+  const canonical = html.match(/<link rel="canonical" href="([^"]+)"\s*\/?>/)?.[1];
+  if (r.redirected || !canonical || new URL(canonical).pathname !== path) {
+    throw new Error(`Expected a directly served canonical page at ${path}`);
+  }
+  canonicalUrls.add(canonical);
   for(const slug of excluded.slugs)if(html.includes(`data-venture="${slug}"`)||new RegExp(`href="/ventures/${slug}/?"`).test(html))throw new Error(`Excluded project linked at ${path}: ${slug}`);
   if(path==='/ventures/'){
    const cards=[...html.matchAll(/<article\b[^>]*data-venture="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
@@ -35,6 +41,12 @@ try{
  for(const s of legacy){const r=await get(`/sharecards/${s}.png`);if(!r.ok)throw new Error(`Legacy artwork missing ${s}`);await sharp(Buffer.from(await r.arrayBuffer())).raw().toBuffer();}
  const absent=['/ventures/not-a-real-project/','/project-images/not-a-real-project','/theses/not-a-real-thesis/',...excluded.slugs.flatMap(s=>[`/ventures/${s}/`,`/project-images/${s}`]),`/ventures/${['ty','dirt'].join('-')}/`];
  for(const path of absent)if((await get(path)).status!==404)throw new Error(`Excluded/unknown route remains ${path}`);
- const sr=await get('/sitemap.xml'),s=await sr.text();if(!sr.ok||retired.test(s)||!data.entries.every(e=>s.includes(`/ventures/${e.slug}`))||!theses.every(t=>s.includes(`/theses/${t.slug}`)))throw new Error('Sitemap incomplete');for(const slug of excluded.slugs)if(new RegExp(`/ventures/${slug}(?:<|/)`).test(s))throw new Error(`Excluded sitemap entry ${slug}`);
+ const sitemap = await get('/sitemap.xml');
+ const xml = await sitemap.text();
+ const locations = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+ if (!sitemap.ok || retired.test(xml) || locations.length !== canonicalUrls.size ||
+     new Set(locations).size !== locations.length || locations.some(url => !canonicalUrls.has(url))) {
+   throw new Error('Sitemap locations must match the directly served canonical pages exactly');
+ }
  console.log('ABUNDANCE_PORTFOLIO_ACCEPTANCE '+JSON.stringify({passed:true,base,routes:paths.length,uniqueProducts:data.entries.length,overlappingTheses:theses.length,allMembershipTags:true,getFoundInChatTheses:memberships.GetFoundInChat.relations.map(r=>r.thesisId),excludedRoutes404:excluded.slugs.length,uniqueDecodedImages:hashes.size,preservedBrandImages:legacy.length,canonicalIdentity:true,sitemap:true,sha:process.env.EXPECTED_SITE_SHA??process.env.VERCEL_GIT_COMMIT_SHA??null,at:new Date().toISOString(),scope:'HTTP/SSR and decoded images; interactive browser acceptance is separate'}));
 }finally{if(child){child.kill('SIGTERM');await sleep(250);if(child.exitCode===null)child.kill('SIGKILL');}}
