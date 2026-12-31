@@ -37,7 +37,12 @@
     "question": "Did the connector return the right tickets?",
     "detail": "Compare two result sets with identical counts. Find the closed ticket and the missing open one before choosing a connector.",
     "action": "Try the ticket check",
-    "url": "https://everymcp.com/blog/mcp-servers-for-database-access#ticket-check"
+    "url": "https://everymcp.com/blog/mcp-servers-for-database-access#ticket-check",
+    "service": {
+      "label": "Sponsorship from $500",
+      "url": "https://everymcp.com/sponsor",
+      "detail": "Build an MCP tool? Use “Ask about EveryMCP” to propose a page, use case and dates. One labeled placement requires approval and a one-time fee."
+    }
   },
   "getfoundinchat": {
     "question": "Why is the quote page still missing?",
@@ -98,29 +103,44 @@
     "question": "Can the team trace the claim behind its decision?",
     "detail": "Put the claim and its citations on one page. Check what is missing before passing the brief to a reviewer.",
     "action": "Open the decision brief",
-    "url": "https://portcoaudit.com/tools/decision-brief.html"
+    "url": "https://portcoaudit.com/tools/decision-brief.html",
+    "service": {
+      "label": "Compare the $999 pack",
+      "url": "https://portcoaudit.com/pricing",
+      "detail": "For one company and market, compare individual reports with the five-report pack. It adds a decision memo, shared sources and a 90-day roadmap."
+    }
   },
   "protocolrank": {
-    "question": "Do the studies measure the outcome you care about?",
-    "detail": "Read the free excerpt to check one claim. The full PDF puts ten protocols in a consistent format for comparing evidence, uncertainty and cost.",
-    "action": "Read the excerpt",
-    "url": "https://protocolrank.com/guides/protocol-ranking-guide#guide-excerpt",
+    "question": "What would each wearable cost per week of use?",
+    "detail": "Compare WHOOP and Oura for free using your prices and expected weeks of wear. The guide covers ten longevity protocols and grades the evidence behind them. It does not rank devices.",
+    "action": "Compare wearable costs",
+    "url": "https://protocolrank.com/compare/whoop-vs-oura-for-recovery-tracking#weekly-cost",
     "offer": {
-      "label": "View the $19 guide",
+      "label": "View the $19 protocol guide",
       "url": "https://protocolrank.com/guides/protocol-ranking-guide"
     }
   },
   "roofrainmaker": {
-    "question": "Which job would help a homeowner choose?",
-    "detail": "Review a finished example before deciding which job to feature. Check permissions and ask about availability before committing to a production schedule.",
-    "action": "Explore job examples",
-    "url": "https://www.roofrainmaker.com/services/roofing-reels"
+    "question": "Can a homeowner find the right service and reach your team?",
+    "detail": "Walk through a fictional roofer’s five-page site. Follow a repair question from the services page to the contact page.",
+    "action": "Explore the sample site",
+    "url": "https://www.roofrainmaker.com/showcase",
+    "service": {
+      "label": "View the $1,995 website launch",
+      "url": "https://www.roofrainmaker.com/websites",
+      "detail": "Request a preview before you commit. The one-time launch includes two revision rounds and a handoff of the site’s source code."
+    }
   },
   "roofingreels": {
     "question": "What can a single job show a prospective customer?",
-    "detail": "Compare three cuts made to answer different estimate questions. Choose the one that helps explain your own scope.",
+    "detail": "Watch three edits of one fictional job. Which one would help explain whether an estimate includes new edge metal?",
     "action": "Watch the sample edits",
-    "url": "https://roofingreels.com/examples/estimate-edge/index.html"
+    "url": "https://roofingreels.com/examples/estimate-edge/index.html",
+    "service": {
+      "label": "Jobsite Proof · $299/month",
+      "url": "https://roofingreels.com/#pricing",
+      "detail": "RoofRainmaker’s editing service covers up to two authorized jobs per month, with one edit per job. Confirm scope and availability first."
+    }
   },
   "shotfreetrt": {
     "question": "Do the booking pages agree on rescheduling?",
@@ -154,13 +174,23 @@
     "question": "Should you split a packaging order?",
     "detail": "Compare case prices and freight for cartons and closures. Change a supplier’s delivery date to see which order can still make packing day.",
     "url": "https://winemakeros.com/cellar-purchase-batch",
-    "action": "Try a packaging order"
+    "action": "Try a packaging order",
+    "service": {
+      "label": "View the $297 Cellar Sprint",
+      "url": "https://winemakeros.com/cellar-sprint",
+      "detail": "For a repeatable handoff, inspect a sample protocol. The Sprint includes a 90-minute session on one workflow and a custom protocol. Check availability first."
+    }
   },
   "brighter-postpartum": {
     "question": "What changed between shifts?",
     "detail": "Use the fictional office example to catch an unassigned handoff and missing permission before a change of shift.",
     "action": "Try the office handoff",
-    "url": "https://brighterpostpartum.com/partners/office-handoff"
+    "url": "https://brighterpostpartum.com/partners/office-handoff",
+    "service": {
+      "label": "Review partner options",
+      "url": "https://brighterpostpartum.com/partners",
+      "detail": "Ask about a partner kit or a handoff for your team. Use business details only and leave out personal and health information."
+    }
   },
   "little-acre-lab": {
     "question": "How many packs should the customer take home?",
@@ -172,7 +202,12 @@
     "question": "Is the ownership evidence current enough for a call?",
     "detail": "Compare a partial extract with a complete record and see how that changes the shortlist.",
     "action": "Run the ownership check",
-    "url": "https://www.buildownsell.com/ownership-screen.html"
+    "url": "https://www.buildownsell.com/ownership-screen.html",
+    "service": {
+      "label": "Research desk · $2,000/month",
+      "url": "https://www.buildownsell.com/buyer-research-desk.html#desk",
+      "detail": "The desk covers one agreed search, two decision briefs and up to six analyst hours each month. Confirm scope and availability first."
+    }
   },
   "catalogproof": {
     "question": "Which variants changed in the catalog update?",
@@ -182,9 +217,9 @@
   },
   "creditlatch": {
     "question": "Which supplier credits need review?",
-    "detail": "Use the free scan on permitted exports. Check flagged rows against the original records before counting any recovery.",
-    "action": "Open the scan",
-    "url": "https://creditlatch.vercel.app/"
+    "detail": "Use the sample ledger to trace a flagged credit back to the source records. Verify each finding before counting any recovery.",
+    "action": "Run the sample scan",
+    "url": "https://creditlatch.vercel.app/app?demo=1"
   },
   "deleterail": {
     "question": "Did an unrelated record change too?",
@@ -193,10 +228,10 @@
     "url": "https://deleterail.vercel.app/sample/postgres"
   },
   "spotbundle": {
-    "question": "Which launch channels are worth researching?",
-    "detail": "See three entries for free. The one-time Channel Map includes eight ranked options with dated sources and caveats. It does not include placement or submissions.",
-    "action": "Read three fictional entries",
-    "url": "https://spotbundle.com/samples/channel-map.html",
+    "question": "How far does a $50 launch budget go?",
+    "detail": "Try three dated publisher prices for free. The $49 Map lists eight fixed channels, leaving $1 for media. Managed submissions are a separate service.",
+    "action": "Try the $50 budget",
+    "url": "https://spotbundle.com/placement-plan/index.html?sample=1&case=cash-ceiling",
     "offer": {
       "label": "View the $49 Channel Map",
       "url": "https://spotbundle.com/#channel-map"
@@ -206,7 +241,12 @@
     "question": "Will this stop fit the weekly route?",
     "detail": "Check detour time, visit frequency and a five-visit month before deciding what to quote.",
     "action": "Try a weekly quote",
-    "url": "https://potentialpools.com/#weekly-quote"
+    "url": "https://potentialpools.com/#weekly-quote",
+    "service": {
+      "label": "Review the $149 first month",
+      "url": "https://potentialpools.com/#first-month-coverage",
+      "detail": "Considering a new area? Inspect the sample report for one ZIP. Confirm coverage and a delivery date first. Renewal requires a separate agreement."
+    }
   },
   "little-lines": {
     "question": "Can you find last year’s drawings?",
@@ -218,13 +258,23 @@
     "question": "What changed in the revised specification?",
     "detail": "Compare the pump example with its source record. Identify which revision to send back for clarification.",
     "action": "Explore a revision review",
-    "url": "https://specsprint.ai/catalog/?exercise=pump-revision"
+    "url": "https://specsprint.ai/catalog/?exercise=pump-revision",
+    "service": {
+      "label": "Review pilot requirements",
+      "url": "https://specsprint.ai/start/",
+      "detail": "Describe one recurring lookup using file counts, fields and revision labels. Keep drawings with your team while you agree on access and scope."
+    }
   },
   "ai-readiness-audit": {
     "question": "Which reply needs a person to step in?",
     "detail": "Try a case where an approval is missing. Save the decision and the condition that would allow a new pilot.",
     "action": "Review a sample reply",
-    "url": "https://ai-readiness-audit-ten.vercel.app/reply-review.html"
+    "url": "https://ai-readiness-audit-ten.vercel.app/reply-review.html",
+    "service": {
+      "label": "View the $2,500 audit scope",
+      "url": "https://ai-readiness-audit-ten.vercel.app/consulting-scope.html",
+      "detail": "When several teams share the decision, review the 90-minute session, workflow map and 90-day roadmap. Agree on scope and timing before booking."
+    }
   },
   "scope-your-saas": {
     "question": "What would justify a software build?",
