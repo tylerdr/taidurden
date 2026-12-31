@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-type ResourceKind = "checklist" | "calculator" | "sample" | "workbook" | "revision_comparison" | "pilot_scope";
+type ResourceKind = "revision_comparison" | "pilot_scope";
 
 export function DirectoryResourceLink({ href, kind, children }: {
   href: string;

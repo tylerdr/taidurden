@@ -1,6 +1,6 @@
 import { ventures } from "@/lib/site";
-import { projectProfile } from "@/lib/project-profile";
-import { renderProjectImage } from "@/lib/project-image";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 
 export const runtime = "nodejs";
 export const dynamic = "force-static";
@@ -10,6 +10,6 @@ export async function GET(_request: Request, {params}: {params: Promise<{slug: s
   const {slug} = await params;
   const project = ventures.find(entry => entry.slug === slug);
   if (!project) return new Response("Project not found", {status:404});
-  const profile=projectProfile(project.id);
-  return renderProjectImage({...project,family:profile.category??project.family}, profile);
+  const png = await readFile(join(process.cwd(), "public", "previews", project.slug + ".png"));
+  return new Response(new Uint8Array(png), {headers: {"Content-Type": "image/png"}});
 }
