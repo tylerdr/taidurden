@@ -55,29 +55,44 @@
     "question": "Will the right image appear when you share a page?",
     "detail": "Check a public link, inspect the preview and retest the same page after a change. Keep private links out of the checker.",
     "action": "Check a public link",
-    "url": "https://ogfixer.com/"
+    "url": "https://ogfixer.com/",
+    "service": {
+      "label": "View the $99 launch review",
+      "url": "https://ogfixer.com/release-review",
+      "detail": "Launching for a client? For two to five public pages on one site, the agency review includes two checks and a one-page brief on which links to share or hold. Request a scope before paying."
+    }
   },
   "ohio-power-picker": {
-    "question": "Which source sent eligible inquiries?",
-    "detail": "Use the broker example to see how resolving disputed rows changes a source comparison. Archived rates are historical.",
-    "action": "Open the broker tools",
-    "url": "https://ohioelectricityrates.com/about#broker-tools"
+    "question": "Should a disputed service job count toward renewal?",
+    "detail": "Find a job listed as both completed and declined. Match the fictional supplier statement to the corrected records and download the exception register.",
+    "url": "https://ohioelectricityrates.com/broker-reconciliation",
+    "action": "Reconcile a sample statement"
   },
   "peakedlabs": {
-    "question": "Does a $140 renewal still cost the same?",
-    "detail": "Compare monthly and 28-day billing for free. The nine printable worksheets add a place to keep written quotes, the clinic’s reply and the date to give notice.",
-    "action": "Compare billing intervals",
-    "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit#renewal-example",
+    "question": "Which costs should you compare before you commit?",
+    "detail": "A low starting price can leave out recurring fees. Compare two fictional annual budgets for free. The peptide guide includes a 69-page PDF and eight worksheets to record cost assumptions, sources and questions.",
+    "action": "Compare two annual budgets",
+    "url": "https://peakedlabs.com/guides/peptide-therapy#free-sample",
     "offer": {
-      "label": "View the $29 decision kit",
-      "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit"
+      "label": "View the $29 peptide guide",
+      "url": "https://peakedlabs.com/guides/peptide-therapy#guide-offer"
+    },
+    "alternative": {
+      "question": "Does a $140 renewal still cost the same?",
+      "detail": "Compare monthly and 28-day billing for free. The nine printable worksheets add a place to keep written quotes, the clinic’s reply and the date to give notice.",
+      "action": "Compare billing intervals",
+      "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit#renewal-example",
+      "offer": {
+        "label": "View the $29 decision kit",
+        "url": "https://peakedlabs.com/guides/trt-clinic-decision-kit"
+      }
     }
   },
   "playdays": {
-    "question": "Can another caregiver run tomorrow’s activity?",
-    "detail": "Start with a single book. See how a printable plan changes when time or supplies run short.",
-    "action": "Try two afternoons",
-    "url": "https://ourplaydays.com/packs/examples/book-week.html"
+    "question": "Can a second caregiver pick up yesterday’s story?",
+    "detail": "Choose a clue, print a card and let the next storyteller continue the game. A voices-only version works without drawings or supplies.",
+    "url": "https://ourplaydays.com/packs/story-week",
+    "action": "Try a free story card"
   },
   "portcoaudit": {
     "question": "Can the team trace the claim behind its decision?",
@@ -130,16 +145,16 @@
     "url": "https://sproutparent.com/sample/calm-scripts/shoe-handoff"
   },
   "uiproof": {
-    "question": "Which screens still need a retest?",
-    "detail": "Check a changed screen on mobile, then see how including its parent screens changes the desktop work left to do.",
-    "action": "Review a sample release",
-    "url": "https://uiproof.com/proof/demo?release=demo-4"
+    "question": "Which screenshot should you take first?",
+    "detail": "Use a six-minute budget to compare two capture plans. See which questions a single screenshot can answer and download the remaining checks.",
+    "url": "https://uiproof.com/regression-capture-planner",
+    "action": "Choose a capture plan"
   },
   "winemakeros": {
-    "question": "Do you need a cellar session for this lot?",
-    "detail": "Check what to prepare, which decisions a session can cover and whether a slot is available before scheduling work.",
-    "action": "Check the session scope",
-    "url": "https://winemakeros.com/pricing"
+    "question": "Should you split a packaging order?",
+    "detail": "Compare case prices and freight for cartons and closures. Change a supplier’s delivery date to see which order can still make packing day.",
+    "url": "https://winemakeros.com/cellar-purchase-batch",
+    "action": "Try a packaging order"
   },
   "brighter-postpartum": {
     "question": "What changed between shifts?",
