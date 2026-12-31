@@ -23,7 +23,7 @@ const services = [
       "Deployed to Vercel (your account or mine)",
       "Source code delivered via GitHub",
     ],
-    cta: "Order a Landing Page",
+    cta: "Draft a landing page brief",
     featured: false,
   },
   {
@@ -41,7 +41,7 @@ const services = [
       "Sitemap and robots.txt",
       "Deployed to your site or a new one",
     ],
-    cta: "Order Content Pack",
+    cta: "Draft a content pack brief",
     featured: true,
   },
   {
@@ -59,7 +59,7 @@ const services = [
       "Continuous internal linking optimization",
       "Cancel anytime — no contracts",
     ],
-    cta: "Start My Engine",
+    cta: "Draft a monthly content brief",
     featured: false,
   },
   {
@@ -77,7 +77,7 @@ const services = [
       "Mobile responsive, 90+ Lighthouse scores",
       "Source code on GitHub, deployed to Vercel",
     ],
-    cta: "Order a Site Build",
+    cta: "Draft a site build brief",
     featured: false,
   },
   {
@@ -95,10 +95,26 @@ const services = [
       "Estimated ROI per automation",
       "Delivered as a polished PDF + interactive dashboard",
     ],
-    cta: "Get My Report",
+    cta: "Draft an automation report brief",
     featured: false,
   },
 ];
+
+function serviceBriefHref(service?: (typeof services)[number]) {
+  const subject = service ? `Service Request: ${service.name}` : "Service Request";
+  const selected = service
+    ? `${service.name} (${service.price}${service.term.startsWith("/") ? "" : " "}${service.term})`
+    : "";
+  const body = [
+    `Service I'm interested in: ${selected}`.trimEnd(),
+    "My business/product:",
+    "What I need:",
+    "Target audience:",
+    "Timeline:",
+    "Budget:",
+  ].join("\r\n\r\n");
+  return `mailto:tai@sprinterconsulting.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
 
 export default function ServicesPage() {
   return (
@@ -120,7 +136,7 @@ export default function ServicesPage() {
           {
             step: "01",
             title: "Submit a Brief",
-            desc: "Describe the outcome, constraints, and context. The brief is reviewed before a payment link is sent.",
+            desc: "Choose a service to open an email draft with its name and price. Describe your project there. The brief is reviewed before a payment link is sent.",
           },
           {
             step: "02",
@@ -186,8 +202,9 @@ export default function ServicesPage() {
                   <p className="font-mono text-xs text-muted-foreground">{service.term}</p>
                 </div>
                 <a
-                  href="#order"
-                  data-ga-event="generate_lead"
+                  href={serviceBriefHref(service)}
+                  aria-label={`${service.cta} by email`}
+                  data-ga-event="service_inquiry_click"
                   data-ga-method="service_brief"
                   data-ga-service={service.name}
                   className={`inline-flex w-full items-center justify-center rounded-lg px-6 py-3 font-medium transition ${
@@ -304,20 +321,20 @@ export default function ServicesPage() {
             No call required. Describe the project and choose a service. The brief is reviewed before a payment link is sent.
           </p>
           <a
-            href="mailto:tai@sprinterconsulting.com?subject=Service%20Request&body=Service%20I%27m%20interested%20in%3A%0A%0AMy%20business%2Fproduct%3A%0A%0AWhat%20I%20need%3A%0A%0ATarget%20audience%3A%0A%0ATimeline%3A%0A%0ABudget%3A"
-            data-ga-event="generate_lead"
+            href={serviceBriefHref()}
+            data-ga-event="service_inquiry_click"
             data-ga-method="service_brief"
             data-ga-placement="order_section"
             className="mt-6 inline-flex items-center gap-2 rounded-lg bg-terminal px-8 py-4 text-lg font-semibold text-black transition hover:bg-[#a8e6cf]"
           >
-            Submit a Brief →
+            Draft a brief →
           </a>
           <p className="mt-3 font-mono text-xs text-muted-foreground">
             Email{" "}
             <a
               href="mailto:tai@sprinterconsulting.com"
               className="text-terminal hover:text-white"
-              data-ga-event="generate_lead"
+              data-ga-event="service_inquiry_click"
               data-ga-method="service_brief"
               data-ga-placement="order_email"
             >
